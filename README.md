@@ -16,11 +16,7 @@ Netheopoiesis 是 Slimefun Addon Jam 2022 的参赛作品，由 Sefiraat 和 J3f
 
 ## 下载
 
-<p align="center">
-  <a href="https://builds.guizhanss.com/SlimefunGuguProject/Netheopoiesis/master">
-    <img src="https://builds.guizhanss.com/f/SlimefunGuguProject/Netheopoiesis/master/badge.svg" alt="Build status"/>
-  </a>
-</p>
+[下载 Netheopoiesis](https://resources.guizhanss.com/plugin/Netheopoiesis)
 
 ## 净化
 
